@@ -1,6 +1,6 @@
 IPCONFIG: This command in Command Prompt uses the following options:
 
-ipconfig                       ... Show information
+    > ipconfig                             ... Show information
     > ipconfig /all                  ... Show detailed information
     > ipconfig /renew                ... renew all adapters
     > ipconfig /renew EL*            ... renew any connection that has its
@@ -19,10 +19,9 @@ To access these, type "ipconfig /?". This command will also give you a few other
 
 PING: This command in Command Prompt uses the following options:
 
-Usage: ping [-t] [-a] [-n count] [-l size] [-f] [-i TTL] [-v TOS]
-            [-r count] [-s count] [[-j host-list] | [-k host-list]]
-            [-w timeout] [-R] [-S srcaddr] [-c compartment] [-p]
-            [-4] [-6] target_name
+Usage: 
+
+ping [-t] [-a] [-n count] [-l size] [-f] [-i TTL] [-v TOS] [-r count] [-s count] [[-j host-list] | [-k host-list]][-w timeout] [-R] [-S srcaddr] [-c compartment] [-p] [-4] [-6] target_name
 
 Options:
     -t             Ping the specified host until stopped.
