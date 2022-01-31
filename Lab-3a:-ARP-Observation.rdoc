@@ -1,0 +1,9 @@
+To clear the ARP Cache on Linux:
+
+"sudo ip neigh flush all"
+
+The ARP filter will allow you to filter out ARP packets in a wireshark capture. 
+
+See Lab 2 options for wireshark cheat sheets
+
+"passwd" command allows you to alter the password of the current account on linux. 
