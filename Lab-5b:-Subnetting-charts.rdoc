@@ -1,0 +1,26 @@
+In this lab:
+
+In this lab we worked with subnetting and learned how to segment a network's IP addresses into different subnets within a central network. 
+
+To subnet a network:
+     Determine number of hosts
+     Arrange networks from largest to smallest
+     Start with the largest network, choose a valid network address (host ID all 0s, broadcast address all 1s)
+     Determine range of IPs available on that network
+
+Given a subnet network address, you determine the broadcast address by adding the binary of the IP address with the binary of the subnet mask. Example below.
+
+If the IP address is 192.168.12.220 and subnet mask as 255.255.255.128 then broadcast address can be deduced in following manner.
+ 
+IP Address:-------11000000 . 10101000 . 00001100 . 11011100
+
+Reverse Mask:---00000000 . 00000000 . 00000000 . 01111111
+
+------------------------------Bitwise OR (take the subnet mask and switch every binary digit so it looks like above) and smash them together----------------------------
+
+Broadcast Address:        11000000 . 10101000 . 00001100 . 11111111
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+To determine the range of usable IP addresses given the subnet network address, you determine the range of IPs beginning with one above the network address, and one below the broadcast address.
+
