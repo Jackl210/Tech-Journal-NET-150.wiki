@@ -24,3 +24,4 @@ Broadcast Address:        11000000 . 10101000 . 00001100 . 11111111
 
 To determine the range of usable IP addresses given the subnet network address, you determine the range of IPs beginning with one above the network address, and one below the broadcast address.
 
+In the event you are lazy like me, or you like the world of automation, https://www.site24x7.com/tools/ipv4-subnetcalculator.html is a calculator that works for dividing up subnets. CHECK EVERYTHING WHEN YOU'RE DONE, THIS IS NOT 100% RELIABLE. 
